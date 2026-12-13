@@ -1,0 +1,322 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فكة — فلوسك لآخر الشهر</title>
+<meta name="description" content="فكة تطبيق فلوس مصري بيربط فودافون كاش وحسابك البنكي، بيرتب مصاريفك ويقولك فاضل لك كام لحد آخر الشهر.">
+<link rel="icon" href="logo-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#14213D; --navy-2:#1E3057; --amber:#F5A524; --cream:#FAF7F0;
+  --ink:#101828; --slate:#5B6478; --mint:#0E9F6E;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);
+  font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;-webkit-font-smoothing:antialiased;
+  line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:'Cairo',sans-serif;font-weight:900;margin:0;line-height:1.12;letter-spacing:-.01em}
+.n{font-family:'Space Grotesk',sans-serif;font-weight:700;direction:ltr;display:inline-block}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;
+  padding:15px 30px;font-weight:700;font-size:16px;border:2px solid transparent;cursor:pointer;
+  transition:transform .15s ease, box-shadow .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn.amber{background:var(--amber);color:var(--navy);box-shadow:0 12px 24px -12px rgba(245,165,36,.9)}
+.btn.ghost{background:transparent;color:var(--navy);border-color:rgba(20,33,61,.18)}
+.btn.light{background:rgba(250,247,240,.12);color:var(--cream);border-color:rgba(250,247,240,.24)}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(250,247,240,.88);
+  backdrop-filter:blur(12px);border-bottom:1px solid rgba(16,24,40,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.nav img{height:38px}
+.links{display:none;gap:26px;font-size:15px;font-weight:600;opacity:.8}
+.links a:hover{opacity:1;color:var(--navy)}
+@media(min-width:900px){.links{display:flex}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(120% 90% at 100% 0%,#213562 0%,#14213D 48%,#0C1424 100%);color:var(--cream);
+  padding:56px 0 70px}
+.hero .dots{position:absolute;inset:0;opacity:.07;
+  background-image:radial-gradient(#FAF7F0 1.3px,transparent 1.3px);background-size:34px 34px}
+.hero .wash{position:absolute;inset:0;background:
+  radial-gradient(46% 34% at 92% 4%,rgba(245,165,36,.2),rgba(245,165,36,0) 70%),
+  radial-gradient(50% 40% at 2% 96%,rgba(61,107,255,.18),rgba(61,107,255,0) 72%)}
+.hero-in{position:relative;display:grid;gap:46px;align-items:center}
+@media(min-width:960px){.hero-in{grid-template-columns:1.05fr .95fr;gap:20px}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;opacity:.72}
+.eyebrow i{width:34px;height:3px;background:var(--amber);border-radius:2px;display:block}
+.hero h1{font-size:clamp(40px,7vw,74px);margin:16px 0 0}
+.hero p{font-size:clamp(16px,2.2vw,20px);opacity:.86;max-width:520px;margin:18px 0 0;font-weight:500}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px}
+.chip{font-size:13px;font-weight:600;padding:8px 16px;border-radius:999px;
+  background:rgba(250,247,240,.1);border:1px solid rgba(250,247,240,.18)}
+
+/* phone */
+.phone-stage{display:flex;justify-content:center;align-items:center;padding:10px 0}
+.phone{width:300px;border-radius:44px;padding:10px;background:linear-gradient(165deg,#33405F,#131B2E 45%,#070B14);
+  box-shadow:0 40px 70px -20px rgba(0,0,0,.6),0 0 0 2px rgba(255,255,255,.07) inset}
+@media(min-width:600px){.phone{width:330px;border-radius:48px}}
+.screen{border-radius:36px;background:var(--cream);overflow:hidden;color:var(--ink)}
+.sbar{display:flex;justify-content:space-between;align-items:center;padding:12px 20px 2px;font-size:12px;font-weight:700}
+.sbar .ic{display:flex;gap:5px;align-items:center;opacity:.8}
+.apptop{display:flex;justify-content:space-between;align-items:center;padding:8px 18px 2px}
+.apptop .hi{font-family:'Cairo';font-weight:800;font-size:18px}
+.apptop .sub{font-size:11px;color:var(--slate)}
+.avatar{width:32px;height:32px;border-radius:50%;background:var(--navy);color:var(--cream);
+  display:flex;align-items:center;justify-content:center;font-family:'Cairo';font-weight:800;font-size:14px}
+.balcard{margin:10px 14px 0;border-radius:20px;padding:16px;color:var(--cream);position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#22335A,#14213D 70%)}
+.balcard:after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:var(--amber);
+  opacity:.18;filter:blur(20px);top:-40px;left:-20px}
+.balcard .lab{font-size:12px;opacity:.72;position:relative}
+.balcard .amt{font-family:'Space Grotesk';font-weight:700;font-size:34px;letter-spacing:-.02em;position:relative}
+.balcard .amt span{font-family:'IBM Plex Sans Arabic';font-size:13px;font-weight:500;opacity:.8;margin-inline-start:5px}
+.chips2{display:flex;gap:6px;margin-top:10px;position:relative}
+.chip2{font-size:10px;padding:4px 10px;border-radius:999px;background:rgba(250,247,240,.12);
+  border:1px solid rgba(250,247,240,.16);font-weight:600}
+.chip2.on{background:var(--amber);color:var(--navy);border-color:var(--amber)}
+.seclab{display:flex;justify-content:space-between;align-items:baseline;padding:14px 18px 6px;font-size:12px;font-weight:700}
+.seclab .mut{color:var(--slate);font-weight:500;font-size:11px}
+.pbar{margin:0 18px;height:8px;border-radius:99px;background:#E7E1D4;overflow:hidden}
+.pbar i{display:block;height:100%;width:56%;border-radius:99px;background:linear-gradient(90deg,#E3941A,var(--amber))}
+.pnote{display:flex;justify-content:space-between;padding:7px 18px 0;font-size:11px;color:var(--slate)}
+.cats{padding:8px 12px 0}
+.cat{display:flex;align-items:center;gap:9px;padding:7px 6px}
+.cat .ico{width:28px;height:28px;border-radius:9px;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.cat .ico svg{width:16px;height:16px}
+.cat .nm{font-size:12.5px;font-weight:600;flex:1}
+.cat .am{font-family:'Space Grotesk';font-weight:700;font-size:13px;direction:ltr}
+.cat .am small{font-family:'IBM Plex Sans Arabic';font-size:9px;color:var(--slate);margin-inline-start:3px}
+.tabbar{display:flex;justify-content:space-around;align-items:center;padding:9px 14px 12px;
+  border-top:1px solid rgba(16,24,40,.07);background:rgba(255,255,255,.5)}
+.tabbar svg{width:18px;height:18px;stroke:#98A2B3;fill:none;stroke-width:1.9}
+
+/* sections */
+section{padding:64px 0}
+.sec-head{max-width:620px}
+.sec-head .k{font-size:14px;font-weight:700;color:var(--amber);letter-spacing:.02em}
+.sec-head h2{font-size:clamp(28px,4.4vw,44px);margin:10px 0 0}
+.sec-head p{font-size:17px;color:var(--slate);margin:14px 0 0}
+.grid3{display:grid;gap:16px;margin-top:36px}
+.grid2{display:grid;gap:16px;margin-top:36px}
+@media(min-width:760px){.grid3{grid-template-columns:repeat(3,1fr)}.grid2{grid-template-columns:1fr 1fr}}
+.card{background:#fff;border:1px solid rgba(16,24,40,.08);border-radius:22px;padding:26px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{margin:0;color:var(--slate);font-size:15.5px}
+.card .ic{width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+  margin-bottom:16px}
+.card .ic svg{width:24px;height:24px}
+.problem{background:var(--navy);color:var(--cream)}
+.problem .sec-head p{color:rgba(250,247,240,.72)}
+.problem .card{background:rgba(250,247,240,.06);border-color:rgba(250,247,240,.14)}
+.problem .card p{color:rgba(250,247,240,.75)}
+.steps{counter-reset:s;display:grid;gap:16px;margin-top:36px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{position:relative;background:#fff;border:1px solid rgba(16,24,40,.08);border-radius:22px;padding:26px 26px 24px}
+.step:before{counter-increment:s;content:counter(s);position:absolute;top:-18px;inset-inline-start:24px;
+  width:44px;height:44px;border-radius:50%;background:var(--amber);color:var(--navy);
+  display:flex;align-items:center;justify-content:center;font-family:'Cairo';font-weight:900;font-size:19px}
+.step h3{margin-top:14px;font-size:19px}
+.step p{margin:8px 0 0;color:var(--slate);font-size:15px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px}
+.gallery img{border-radius:14px;border:1px solid rgba(16,24,40,.08);aspect-ratio:4/5;object-fit:cover;width:100%}
+.gallery a{display:block}
+.band{background:linear-gradient(140deg,#1E3057,#14213D 60%,#0C1424);color:var(--cream);
+  border-radius:28px;padding:44px 30px;text-align:center;margin:0 0 8px}
+.band h2{font-size:clamp(26px,4.2vw,38px)}
+.band p{opacity:.8;margin:12px auto 0;max-width:520px}
+.band .cta{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:26px}
+footer{padding:44px 0 34px;border-top:1px solid rgba(16,24,40,.1);margin-top:40px}
+.foot-grid{display:grid;gap:26px}
+@media(min-width:760px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr}}
+footer h4{font-family:'Cairo';font-size:16px;margin:0 0 10px}
+footer p,footer a{font-size:14.5px;color:var(--slate);margin:0 0 6px}
+footer a:hover{color:var(--navy)}
+.note{margin-top:26px;padding-top:20px;border-top:1px solid rgba(16,24,40,.08);
+  font-size:13px;color:var(--slate);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="index.html"><img src="logo-primary.svg" alt="فكة"></a>
+    <nav class="links">
+      <a href="#problem">المشكلة</a>
+      <a href="#features">المميزات</a>
+      <a href="#how">إزاي بتشتغل</a>
+      <a href="social.html">صفحتنا</a>
+    </nav>
+    <a class="btn amber" href="#download">حمّل فكة</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="dots"></div><div class="wash"></div>
+  <div class="wrap hero-in">
+    <div>
+      <span class="eyebrow"><i></i>تطبيق فلوس مصري</span>
+      <h1>فلوسك<br>لآخر الشهر</h1>
+      <p>فكة بيربط فودافون كاش وحسابك البنكي، بيرتب مصاريفك أوتوماتيك، ويقولك فاضل لك كام
+        لحد آخر الشهر. من غير بنك، وبالعربي المصري.</p>
+      <div class="cta">
+        <a class="btn amber" href="#download">حمّل فكة</a>
+        <a class="btn light" href="social.html">شوف البوستات</a>
+      </div>
+      <div class="chips">
+        <span class="chip">فودافون كاش</span>
+        <span class="chip">إنستاباي</span>
+        <span class="chip">من غير بنك</span>
+        <span class="chip">بالعربي المصري</span>
+      </div>
+    </div>
+    <div class="phone-stage">
+      <div class="phone"><div class="screen">
+        <div class="sbar"><div class="ic">
+          <svg width="16" height="9" viewBox="0 0 26 14" fill="#101828"><rect y="8" width="4" height="6" rx="1"/><rect x="6" y="5" width="4" height="9" rx="1"/><rect x="12" y="2" width="4" height="12" rx="1"/><rect x="18" width="4" height="14" rx="1"/></svg>
+          <svg width="14" height="9" viewBox="0 0 22 14" fill="none" stroke="#101828" stroke-width="1.8"><path d="M1 5a14 14 0 0 1 20 0M4 8.5a10 10 0 0 1 14 0"/><circle cx="11" cy="12" r="1.5" fill="#101828"/></svg>
+          <svg width="16" height="9" viewBox="0 0 26 14"><rect x="1" y="2" width="20" height="10" rx="3" fill="none" stroke="#101828" stroke-width="1.6"/><rect x="3" y="4" width="14" height="6" rx="1.6" fill="#101828"/></svg>
+        </div><div>9:41</div></div>
+        <div class="apptop"><div><div class="hi">أهلاً يا أحمد</div><div class="sub">الأحد 13 ديسمبر</div></div><div class="avatar">أ</div></div>
+        <div class="balcard"><div class="lab">الرصيد المتاح</div><div class="amt">4,870<span>جنيه</span></div>
+          <div class="chips2"><span class="chip2 on">فودافون كاش</span><span class="chip2">إنستاباي</span><span class="chip2">البنك</span></div>
+        </div>
+        <div class="seclab"><span>فاضل لك الشهر ده</span><span class="mut">يوم 13 من 30</span></div>
+        <div class="pbar"><i></i></div>
+        <div class="pnote"><span>840 جنيه فاضلين</span><span>صرفت 4,030</span></div>
+        <div class="cats">
+          <div class="cat"><div class="ico" style="background:rgba(245,165,36,.18)"><svg viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="2" stroke-linecap="round"><path d="M7 3v6.5a2 2 0 0 0 4 0V3"/><path d="M9 9.5V21"/><path d="M17 3c1.6 1.4 2.2 3.2 2.2 5.6 0 2-1 3-2.2 3.4V21"/></svg></div><div class="nm">أكل وشرب</div><div class="am">1,240<small>جنيه</small></div></div>
+          <div class="cat"><div class="ico" style="background:rgba(61,107,255,.14)"><svg viewBox="0 0 24 24" fill="none" stroke="#3D6BFF" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="13" rx="3"/><path d="M3 10h18M7 17v3M17 17v3"/></svg></div><div class="nm">مواصلات</div><div class="am">380<small>جنيه</small></div></div>
+          <div class="cat"><div class="ico" style="background:rgba(224,87,79,.14)"><svg viewBox="0 0 24 24" fill="none" stroke="#E0574F" stroke-width="2" stroke-linecap="round"><path d="M5 3h14v18l-2.5-2-2 2-2.5-2-2 2L7.5 19 5 21V3z"/><path d="M9 8h6M9 12h6"/></svg></div><div class="nm">فواتير</div><div class="am">620<small>جنيه</small></div></div>
+          <div class="cat"><div class="ico" style="background:rgba(14,159,110,.14)"><svg viewBox="0 0 24 24" fill="none" stroke="#0E9F6E" stroke-width="2" stroke-linecap="round"><path d="M4 8h13v7a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8z"/><path d="M17 9h2.5a2.5 2.5 0 0 1 0 5H17"/></svg></div><div class="nm">قهوة</div><div class="am">210<small>جنيه</small></div></div>
+        </div>
+        <div class="tabbar">
+          <svg viewBox="0 0 24 24" stroke="#14213D" style="stroke:#14213D"><path d="M4 11l8-7 8 7"/><path d="M6 10v9h12v-9"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V5M16 20v-7M22 20H2"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M21 3L3 10.5l7 2.5 2.5 7L21 3z"/></svg>
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+        </div>
+      </div></div>
+    </div>
+  </div>
+</div>
+
+<section id="problem" class="problem">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="k">المشكلة</div>
+      <h2>فلوسك راحت فين؟</h2>
+      <p>آخر الشهر جاي والرصيد ولا كأنه كان. المشكلة مش إنك بتصرف كتير، إنك مش شايف على إيه.</p>
+    </div>
+    <div class="grid3">
+      <div class="card"><div class="ic" style="background:rgba(245,165,36,.18)"><svg viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>المصروف مبعتر</h3><p>فودافون كاش هنا، والبنك هناك، والكاش في الجيب. مفيش مكان واحد بيوريك الصورة كلها.</p></div>
+      <div class="card"><div class="ic" style="background:rgba(245,165,36,.18)"><svg viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="2" stroke-linecap="round"><path d="M4 19V5M4 19h16"/><path d="M8 15l4-5 3 3 4-6"/></svg></div>
+        <h3>مفيش تصنيف</h3><p>كشف الحساب بيقولك صرفت كام، مش صرفت على إيه. والفرق ده هو اللي بيوجع.</p></div>
+      <div class="card"><div class="ic" style="background:rgba(245,165,36,.18)"><svg viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 11h18"/></svg></div>
+        <h3>آخر الشهر بيجيب آخره</h3><p>مفيش حاجة بتقولك «فاضل لك كام يوم وتصرف كام في اليوم» غير إنك تقعد تحسب لوحدك.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="k">المميزات</div>
+      <h2>أربع حاجات بتفرق</h2>
+      <p>فكة مش تطبيق بنك، فكة صاحبك اللي بيفهم في الفلوس.</p>
+    </div>
+    <div class="grid2">
+      <div class="card"><div class="ic" style="background:rgba(245,165,36,.16)"><svg viewBox="0 0 24 24" fill="none" stroke="#F5A524" stroke-width="2" stroke-linecap="round"><path d="M4 6h7M4 12h7M4 18h7"/><path d="M14 6h6M14 12h6M14 18h6"/></svg></div>
+        <h3>تصنيف أوتوماتيك</h3><p>كل عملية بتتحول لتصنيف لوحدها: أكل، مواصلات، فواتير، قهوة. من غير ما تكتب حاجة.</p></div>
+      <div class="card"><div class="ic" style="background:rgba(14,159,110,.14)"><svg viewBox="0 0 24 24" fill="none" stroke="#0E9F6E" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M8 13l3 3 5-6"/></svg></div>
+        <h3>فاضل لك كام</h3><p>رقم واحد كبير: فاضل لك كام جنيه وكام يوم، وتقدر تصرف كام في اليوم من غير ما تتزنق.</p></div>
+      <div class="card"><div class="ic" style="background:rgba(61,107,255,.14)"><svg viewBox="0 0 24 24" fill="none" stroke="#3D6BFF" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.4"/><path d="M3 20a6 6 0 0 1 12 0M15 20a5 5 0 0 1 6-4.9"/></svg></div>
+        <h3>قسّمة الحساب</h3><p>فاتورة القهوة 320 جنيه على 4؟ فكة تقسمها وتبعت لكل واحد نصيبه في ثانية.</p></div>
+      <div class="card"><div class="ic" style="background:rgba(139,92,246,.14)"><svg viewBox="0 0 24 24" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg></div>
+        <h3>تحويل فوري</h3><p>ابعت فلوس على إنستاباي أو فودافون كاش في ثانية، من غير ما تخرج من التطبيق.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="background:#fff;border-top:1px solid rgba(16,24,40,.07);border-bottom:1px solid rgba(16,24,40,.07)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="k">إزاي بتشتغل</div>
+      <h2>ثلاث خطوات وبس</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>اربط محفظتك أو بنكك</h3><p>فودافون كاش، إنستاباي، أو حساب بنكي. الربط مش محتاج بنك أصلاً.</p></div>
+      <div class="step"><h3>سيب فكة ترتب</h3><p>أول ما تصرف، فكة تصنّف العملية وتحسبها على ميزانية الشهر.</p></div>
+      <div class="step"><h3>اعرف فاضل لك كام</h3><p>كل يوم الصبح رقم واحد: فاضل لك كام، وتقدر تصرف كام النهاردة.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="k">من الحساب</div>
+      <h2>آخر البوستات</h2>
+      <p>الحملة التعريفية للتطبيق على السوشيال.</p>
+    </div>
+    <div class="gallery">
+      <a href="social.html"><img src="post-1.png" alt="بوست إطلاق فكة"></a>
+      <a href="social.html"><img src="post-4.png" alt="بوست فاضل لك كام يوم"></a>
+      <a href="social.html"><img src="post-5.png" alt="بوست قسّمة الحساب"></a>
+    </div>
+    <p style="margin-top:18px"><a class="btn ghost" href="social.html">شوف الصفحة كاملة</a></p>
+  </div>
+</section>
+
+<section id="download" style="padding-top:0">
+  <div class="wrap">
+    <div class="band">
+      <h2>جاهز تعرف فلوسك راحت فين؟</h2>
+      <p>فكة في مرحلة البيتا دلوقتي. ابعتلنا وهنبعتلك نسخة تجريبية، ولو عندك ملاحظة قولها.</p>
+      <div class="cta">
+        <a class="btn amber" href="mailto:ahmedgharip2004@gmail.com?subject=عايز%20نسخة%20من%20فكة">اطلب نسخة تجريبية</a>
+        <a class="btn light" href="social.html">تابعنا على السوشيال</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img src="logo-primary.svg" style="height:40px;margin-bottom:12px" alt="فكة">
+        <p>فكة — تطبيق فلوس مصري للشباب من 18 لـ30 سنة. فلوسك لآخر الشهر.</p>
+      </div>
+      <div>
+        <h4>تواصل معانا</h4>
+        <p><a href="mailto:ahmedgharip2004@gmail.com">ahmedgharip2004@gmail.com</a></p>
+        <p>العاشر من رمضان، الشرقية، مصر</p>
+        <p>@fakka.app</p>
+      </div>
+      <div>
+        <h4>الموقع</h4>
+        <p><a href="#features">المميزات</a></p>
+        <p><a href="social.html">صفحة السوشيال</a></p>
+        <p><a href="#download">نسخة تجريبية</a></p>
+      </div>
+    </div>
+    <div class="note">
+      <span>© 2026 فكة. كل الحقوق محفوظة.</span>
+      <span>مشروع تسويق رقمي — الجامعة المصرية الروسية</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
