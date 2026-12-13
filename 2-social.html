@@ -1,181 +1,124 @@
 <!doctype html>
-<html dir="rtl" lang="ar">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>فكة (@fakka.app) · صفحة تجريبية</title>
+<title>Fakka — @fakka.app</title>
+<meta name="description" content="The Fakka Instagram page: six launch posts for a money app built for young Egyptians.">
 <link rel="icon" href="logo-mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#14213D;--amber:#F5A524;--cream:#FAF7F0;--ink:#101828;--slate:#5B6478}
+:root{--navy:#14213D;--amber:#F5A524;--cream:#FAF7F0;--ink:#101828;--slate:#5B6478;--line:rgba(16,24,40,.1)}
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:var(--ink);font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;
-  -webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%}
+body{margin:0;background:#F4F1EA;color:var(--ink);font-family:'Inter',system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;line-height:1.55;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:935px;margin:0 auto;padding:0 16px}
-header{border-bottom:1px solid rgba(16,24,40,.1);position:sticky;top:0;background:#fff;z-index:20}
-.nav{height:60px;display:flex;align-items:center;justify-content:space-between}
-.nav .brand{display:flex;align-items:center;gap:10px}
-.nav .brand img{height:30px}
-.nav .brand span{font-family:'Cairo';font-weight:900;font-size:19px}
-.nav .links{display:flex;gap:16px;font-size:14px;font-weight:600;color:var(--slate)}
-.nav .links a:hover{color:var(--ink)}
-.demo-bar{background:var(--navy);color:#FAF7F0;font-size:13px;text-align:center;padding:9px 16px}
-.demo-bar b{color:var(--amber)}
-
-.profile{padding:30px 0 8px}
-.p-top{display:flex;gap:26px;align-items:center}
-@media(max-width:640px){.p-top{gap:16px}}
-.avatar{width:110px;height:110px;border-radius:50%;background:var(--amber);display:flex;align-items:center;
-  justify-content:center;flex:0 0 auto;border:3px solid #fff;box-shadow:0 0 0 3px var(--amber)}
-.avatar img{width:78%}
-@media(max-width:640px){.avatar{width:78px;height:78px}}
-.p-info{flex:1;min-width:0}
-.p-name{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.p-name h1{font-family:'Cairo';font-weight:900;font-size:22px;margin:0}
-.p-name .verified{width:18px;height:18px}
-.p-name .follow{background:var(--navy);color:#fff;border-radius:9px;padding:7px 18px;font-size:13.5px;
-  font-weight:700;border:0;cursor:pointer}
-.p-name .msg{background:#EFEFEF;color:var(--ink);border-radius:9px;padding:7px 16px;font-size:13.5px;
-  font-weight:700;border:0;cursor:pointer}
-.stats{display:flex;gap:26px;margin-top:14px;font-size:14.5px}
-.stats b{font-family:'Space Grotesk';font-weight:700}
-.bio{margin-top:16px;font-size:14.5px;line-height:1.7}
-.bio .nm{font-weight:700}
-.bio .tag{color:var(--slate)}
-.bio a{color:#00376B;font-weight:600}
-.tabs{display:flex;justify-content:center;gap:56px;border-top:1px solid rgba(16,24,40,.1);margin-top:26px}
-.tab{padding:14px 0;font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--slate);
-  border-top:2px solid transparent;margin-top:-1px;display:flex;align-items:center;gap:7px}
-.tab.on{color:var(--ink);border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:4px}
-@media(min-width:640px){.grid{gap:14px;margin-top:18px}}
-.cell{position:relative;cursor:pointer;overflow:hidden;background:#f4f1ea}
-.cell img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .35s ease}
+img{display:block;max-width:100%}
+.topbar{background:var(--navy);color:var(--cream);font-size:13px}
+.topbar .in{max-width:900px;margin:0 auto;padding:10px 18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.topbar a{opacity:.9;font-weight:600}
+.topbar a:hover{color:var(--amber)}
+.shell{max-width:900px;margin:0 auto;padding:0 16px}
+.profile{background:#fff;border:1px solid var(--line);border-radius:0 0 20px 20px;padding:22px 20px 18px;
+  display:flex;gap:22px;align-items:center}
+@media(min-width:700px){.profile{padding:26px 26px 22px;gap:44px}}
+.avatar{width:88px;height:88px;border-radius:50%;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(150deg,#22335A,#14213D);color:var(--cream);font-family:'Space Grotesk';font-weight:700;
+  font-size:34px;border:3px solid #fff;box-shadow:0 0 0 3px var(--amber)}
+@media(min-width:700px){.avatar{width:118px;height:118px;font-size:44px}}
+.pinfo{flex:1;min-width:0}
+.uname{font-family:'Space Grotesk';font-weight:700;font-size:20px;letter-spacing:-.02em;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.uname .vf{width:17px;height:17px;background:#3D6BFF;border-radius:50%;display:inline-flex;align-items:center;justify-content:center}
+.uname .vf svg{width:10px;height:10px;stroke:#fff;stroke-width:3;fill:none}
+.handle{font-size:14px;color:var(--slate)}
+.stats{display:flex;gap:20px;margin-top:12px;font-size:14px}
+.stats b{font-family:'Space Grotesk';font-size:15px}
+.bio{margin-top:12px;font-size:14px;white-space:pre-line}
+.bio .hl{color:#3D6BFF;font-weight:600}
+.btnrow{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.b{flex:1;min-width:120px;text-align:center;border-radius:10px;padding:9px 14px;font-size:14px;font-weight:600;
+  font-family:'Space Grotesk'}
+.b.pri{background:var(--navy);color:var(--cream)}
+.b.sec{background:#EFECE4;color:var(--navy)}
+.highlights{display:flex;gap:16px;padding:16px 4px 6px;overflow-x:auto}
+.hi{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11px;font-weight:600;flex:0 0 auto;width:74px;text-align:center}
+.hi .ring{width:64px;height:64px;border-radius:50%;border:2px solid var(--amber);padding:2px}
+.hi .ring img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.hi .ring.plain{display:flex;align-items:center;justify-content:center;background:#EFECE4;border-color:#D9D3C6;
+  font-family:'Space Grotesk';font-weight:700;font-size:20px;color:var(--navy)}
+.tabs{display:flex;border-top:1px solid var(--line);margin-top:12px}
+.tab{flex:1;text-align:center;padding:12px 0;font-size:12px;font-weight:600;letter-spacing:.08em;color:#98A2B3;
+  border-top:2px solid transparent;margin-top:-1px}
+.tab.on{color:var(--navy);border-top-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:3px 0 0}
+@media(min-width:700px){.grid{gap:6px;border-radius:12px;overflow:hidden}}
+.cell{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:#E7E1D4}
+.cell img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
 .cell:hover img{transform:scale(1.04)}
-.cell .ov{position:absolute;inset:0;background:rgba(16,24,40,.35);opacity:0;transition:opacity .25s;
-  display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:700;gap:16px}
+.cell .ov{position:absolute;inset:0;background:rgba(16,24,40,.5);color:#fff;display:flex;align-items:center;
+  justify-content:center;gap:16px;font-size:13px;font-weight:700;opacity:0;transition:opacity .25s}
 .cell:hover .ov{opacity:1}
-footer{padding:40px 0 34px;text-align:center;font-size:13px;color:var(--slate);
-  border-top:1px solid rgba(16,24,40,.08);margin-top:34px}
-footer .l{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:10px}
-footer a:hover{color:var(--ink)}
-
-/* lightbox */
-.lb{position:fixed;inset:0;background:rgba(12,20,36,.92);display:none;align-items:center;justify-content:center;
-  z-index:100;padding:20px}
-.lb.on{display:flex}
-.lb img{max-height:88vh;max-width:100%;border-radius:10px;box-shadow:0 30px 60px rgba(0,0,0,.5)}
-.lb .close{position:absolute;top:18px;inset-inline-end:22px;color:#fff;font-size:34px;line-height:1;
-  cursor:pointer;opacity:.8}
-.lb .nav{position:absolute;top:50%;transform:translateY(-50%);color:#fff;font-size:40px;cursor:pointer;
-  opacity:.7;padding:10px 18px;user-select:none}
-.lb .prev{inset-inline-start:6px}
-.lb .next{inset-inline-end:6px}
+.cap{position:absolute;left:0;right:0;bottom:0;padding:8px 9px;font-size:10.5px;font-weight:600;color:#fff;
+  background:linear-gradient(transparent,rgba(16,24,40,.72))}
+footer{max-width:900px;margin:0 auto;padding:34px 16px 44px;font-size:13px;color:var(--slate);text-align:center}
+footer img{height:28px;margin:0 auto 12px}
+footer a{font-weight:600;color:var(--navy)}
 </style>
 </head>
 <body>
 
-<div class="demo-bar">صفحة تجريبية لمشروع جامعي — <b>مش حساب حقيقي على إنستجرام</b></div>
+<div class="topbar"><div class="in">
+  <span>Demo page built for a Digital Marketing project &mdash; not a live account</span>
+  <a href="index.html">&larr; Back to the landing page</a>
+</div></div>
 
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="index.html"><img src="logo-primary.svg" alt="فكة"><span>فكة</span></a>
-    <nav class="links">
-      <a href="index.html">الموقع</a>
-      <a href="#grid">المنشورات</a>
-      <a href="mailto:ahmedgharip2004@gmail.com">تواصل</a>
-    </nav>
-  </div>
-</header>
-
-<div class="wrap">
+<div class="shell">
   <div class="profile">
-    <div class="p-top">
-      <div class="avatar"><img src="logo-mark.svg" alt="فكة"></div>
-      <div class="p-info">
-        <div class="p-name">
-          <h1>fakka.app</h1>
-          <svg class="verified" viewBox="0 0 24 24" fill="#3897F0"><path d="M12 1.5l2.4 2.1 3.1-.5 1.1 3 3 1.1-.5 3.1 2.1 2.4-2.1 2.4.5 3.1-3 1.1-1.1 3-3.1-.5L12 22.5l-2.4-2.1-3.1.5-1.1-3-3-1.1.5-3.1L.8 12l2.1-2.4-.5-3.1 3-1.1 1.1-3 3.1.5L12 1.5z"/><path d="M10.6 15.4l-3-3 1.3-1.3 1.7 1.7 4.5-4.5 1.3 1.3-5.8 5.8z" fill="#fff"/></svg>
-          <button class="follow">متابعة</button>
-          <button class="msg">رسالة</button>
-        </div>
-        <div class="stats">
-          <span><b>6</b> منشورات</span>
-          <span><b>1,248</b> متابع</span>
-          <span><b>12</b> متابَع</span>
-        </div>
+    <div class="avatar">F</div>
+    <div class="pinfo">
+      <div class="uname">Fakka <span class="vf"><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg></span></div>
+      <div class="handle">@fakka.app &middot; Money app</div>
+      <div class="stats">
+        <span><b>1,284</b> posts</span><span><b>12.4k</b> followers</span><span><b>38</b> following</span>
+      </div>
+      <div class="bio">Your money, all month long.
+      <span class="hl">#Fakka</span> <span class="hl">#فلوسك</span>
+      Built in Egypt for 18&ndash;30. Vodafone Cash &middot; InstaPay &middot; no bank needed.
+      ahmedgharip2004@gmail.com</div>
+      <div class="btnrow">
+        <a class="b pri" href="index.html">Get Fakka</a>
+        <a class="b sec" href="mailto:ahmedgharip2004@gmail.com?subject=Fakka">Message</a>
       </div>
     </div>
-    <div class="bio">
-      <div class="nm">فكة · تطبيق فلوس مصري</div>
-      <div class="tag">فلوسك لآخر الشهر · من غير بنك · فودافون كاش وإنستاباي</div>
-      <div class="tag">بيتكلم مصري، بيرتب مصاريفك، ويقسّم الحساب مع الصحاب.</div>
-      <a href="index.html">ahmedamir055.github.io/fakka</a>
-    </div>
   </div>
 
-  <div class="tabs">
-    <div class="tab on">
-      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
-      المنشورات
-    </div>
-    <div class="tab">
-      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="3,3 21,3 21,17 8,17 3,21"/></svg>
-      الريلز
-    </div>
+  <div class="highlights">
+    <div class="hi"><div class="ring plain">F</div>Launch</div>
+    <div class="hi"><div class="ring"><img src="post-2.png" alt=""></div>Spending</div>
+    <div class="hi"><div class="ring"><img src="post-3.png" alt=""></div>Sorting</div>
+    <div class="hi"><div class="ring"><img src="post-4.png" alt=""></div>Days left</div>
+    <div class="hi"><div class="ring"><img src="post-5.png" alt=""></div>Split</div>
+    <div class="hi"><div class="ring"><img src="post-6.png" alt=""></div>No bank</div>
   </div>
-</div>
 
-<div class="wrap" id="grid">
-  <div class="grid" id="posts">
-    <div class="cell" data-i="0"><img src="post-1.png" alt="بوست إطلاق فكة"><div class="ov"><span>♥ 214</span><span>💬 18</span></div></div>
-    <div class="cell" data-i="1"><img src="post-2.png" alt="بوست فلوسك راحت فين"><div class="ov"><span>♥ 186</span><span>💬 24</span></div></div>
-    <div class="cell" data-i="2"><img src="post-3.png" alt="بوست تصنيف المصاريف"><div class="ov"><span>♥ 173</span><span>💬 12</span></div></div>
-    <div class="cell" data-i="3"><img src="post-4.png" alt="بوست فاضل كام يوم"><div class="ov"><span>♥ 268</span><span>💬 31</span></div></div>
-    <div class="cell" data-i="4"><img src="post-5.png" alt="بوست قسّمة الحساب"><div class="ov"><span>♥ 302</span><span>💬 44</span></div></div>
-    <div class="cell" data-i="5"><img src="post-6.png" alt="بوست من غير بنك"><div class="ov"><span>♥ 241</span><span>💬 27</span></div></div>
+  <div class="tabs"><div class="tab on">POSTS</div><div class="tab">REELS</div><div class="tab">TAGGED</div></div>
+
+  <div class="grid">
+    <a class="cell" href="post-1.png"><img src="post-1.png" alt="Fakka launch post"><div class="cap">Your money, all month long.</div></a>
+    <a class="cell" href="post-2.png"><img src="post-2.png" alt="Where did it all go"><div class="cap">Where did it all go?</div></a>
+    <a class="cell" href="post-3.png"><img src="post-3.png" alt="Every pound sorted"><div class="cap">Every pound, sorted.</div></a>
+    <a class="cell" href="post-4.png"><img src="post-4.png" alt="12 days left"><div class="cap">12 days left, 840 EGP to go.</div></a>
+    <a class="cell" href="post-5.png"><img src="post-5.png" alt="Split the bill"><div class="cap">Split it, no awkwardness.</div></a>
+    <a class="cell" href="post-6.png"><img src="post-6.png" alt="No bank needed"><div class="cap">No bank needed.</div></a>
   </div>
 </div>
 
 <footer>
-  <div class="wrap">
-    <img src="logo-primary.svg" style="height:34px;margin:0 auto 10px" alt="فكة">
-    <div>صفحة تجريبية لمشروع تسويق رقمي — الجامعة المصرية الروسية 2026</div>
-    <div class="l">
-      <a href="index.html">الموقع</a>
-      <a href="mailto:ahmedgharip2004@gmail.com">ahmedgharip2004@gmail.com</a>
-      <span>@fakka.app</span>
-    </div>
-  </div>
+  <img src="logo-primary.svg" alt="Fakka">
+  <p>Fakka &mdash; Digital Marketing project, Egyptian Russian University. Posts, page and landing page built for the assignment.</p>
+  <p><a href="index.html">Landing page</a></p>
 </footer>
-
-<div class="lb" id="lb">
-  <span class="close" id="lbClose">×</span>
-  <span class="nav prev" id="lbPrev">›</span>
-  <img id="lbImg" src="" alt="">
-  <span class="nav next" id="lbNext">‹</span>
-</div>
-
-<script>
-const srcs = ['post-1.png','post-2.png','post-3.png','post-4.png','post-5.png','post-6.png'];
-const lb = document.getElementById('lb'), img = document.getElementById('lbImg');
-let cur = 0;
-function open(i){ cur = (i + srcs.length) % srcs.length; img.src = srcs[cur]; lb.classList.add('on'); }
-document.querySelectorAll('.cell').forEach(c => c.addEventListener('click', () => open(+c.dataset.i)));
-document.getElementById('lbClose').addEventListener('click', () => lb.classList.remove('on'));
-document.getElementById('lbPrev').addEventListener('click', e => { e.stopPropagation(); open(cur - 1); });
-document.getElementById('lbNext').addEventListener('click', e => { e.stopPropagation(); open(cur + 1); });
-lb.addEventListener('click', e => { if (e.target === lb) lb.classList.remove('on'); });
-document.addEventListener('keydown', e => {
-  if (!lb.classList.contains('on')) return;
-  if (e.key === 'Escape') lb.classList.remove('on');
-  if (e.key === 'ArrowRight') open(cur - 1);
-  if (e.key === 'ArrowLeft') open(cur + 1);
-});
-</script>
 </body>
 </html>
