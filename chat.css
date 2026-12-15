@@ -71,3 +71,7 @@
   .fk-msg{max-width:90%}
 }
 @media(prefers-reduced-motion:reduce){.fk-chat[data-open="true"] .fk-panel{animation:none}.fk-fab:hover{transform:none}}
+
+/* keep the floating button clear of the footer text */
+body{padding-bottom:96px}
+@media(max-width:560px){body{padding-bottom:84px}}
