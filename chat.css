@@ -1,0 +1,73 @@
+/* Fakka assistant - floating chat widget. Self-contained, no dependencies. */
+.fk-chat{--fk-navy:#14213D;--fk-navy2:#1E3057;--fk-amber:#F5A524;--fk-cream:#FAF7F0;--fk-ink:#101828;--fk-slate:#5B6478;
+  font-family:'Inter',system-ui,sans-serif;position:fixed;right:18px;bottom:18px;z-index:80;direction:ltr}
+.fk-chat *{box-sizing:border-box}
+
+.fk-fab{display:flex;align-items:center;gap:10px;border:0;cursor:pointer;background:var(--fk-amber);color:var(--fk-navy);
+  font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:15px;letter-spacing:-.01em;
+  padding:0 20px 0 16px;height:56px;border-radius:999px;box-shadow:0 14px 28px -12px rgba(20,33,61,.55);
+  transition:transform .16s ease,box-shadow .16s ease}
+.fk-fab:hover{transform:translateY(-2px);box-shadow:0 18px 32px -12px rgba(20,33,61,.6)}
+.fk-fab svg{width:24px;height:24px;flex:0 0 auto}
+.fk-fab .fk-fab-txt{white-space:nowrap}
+.fk-fab .fk-dot{width:8px;height:8px;border-radius:50%;background:#0E9F6E;box-shadow:0 0 0 3px rgba(14,159,110,.22)}
+.fk-chat[data-open="true"] .fk-fab{display:none}
+
+.fk-panel{position:absolute;padding:0;margin:0;right:0;bottom:0;width:380px;max-width:calc(100vw - 24px);height:560px;max-height:calc(100vh - 36px);
+  display:none;flex-direction:column;overflow:hidden;border-radius:22px;background:var(--fk-cream);
+  border:1px solid rgba(16,24,40,.12);box-shadow:0 30px 60px -20px rgba(20,33,61,.45),0 0 0 1px rgba(20,33,61,.04);
+  transform-origin:bottom right}
+.fk-chat[data-open="true"] .fk-panel{display:flex;animation:fkIn .18s ease-out}
+@keyframes fkIn{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+
+.fk-head{display:flex;align-items:center;gap:10px;padding:14px 14px 14px 16px;color:var(--fk-cream);
+  background:linear-gradient(150deg,#22335A,#14213D 70%);flex:0 0 auto}
+.fk-head img{height:26px;width:auto}
+.fk-head .fk-h-txt{flex:1;min-width:0}
+.fk-head .fk-h-t{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:15.5px;letter-spacing:-.01em;line-height:1.2}
+.fk-head .fk-h-s{font-size:11px;opacity:.72;line-height:1.35;margin-top:2px}
+.fk-close{border:0;background:rgba(250,247,240,.12);color:var(--fk-cream);width:32px;height:32px;border-radius:50%;
+  cursor:pointer;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.fk-close:hover{background:rgba(250,247,240,.22)}
+.fk-close svg{width:16px;height:16px}
+
+.fk-log{flex:1 1 auto;overflow-y:auto;overscroll-behavior:contain;padding:16px 14px 8px;display:flex;flex-direction:column;gap:10px}
+.fk-log::-webkit-scrollbar{width:8px}
+.fk-log::-webkit-scrollbar-thumb{background:rgba(16,24,40,.16);border-radius:99px}
+.fk-msg{max-width:86%;padding:10px 13px;border-radius:16px;font-size:13.5px;line-height:1.55;white-space:pre-wrap;word-wrap:break-word}
+.fk-msg.fk-bot{align-self:flex-start;background:#fff;color:var(--fk-ink);border:1px solid rgba(16,24,40,.09);border-bottom-left-radius:6px}
+.fk-msg.fk-user{align-self:flex-end;background:var(--fk-navy);color:var(--fk-cream);border-bottom-right-radius:6px}
+.fk-msg a{color:#B8740A;font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.fk-msg.fk-user a{color:var(--fk-amber)}
+.fk-msg strong{font-weight:700}
+.fk-typing{align-self:flex-start;display:flex;gap:4px;padding:12px 14px;background:#fff;border:1px solid rgba(16,24,40,.09);border-radius:16px;border-bottom-left-radius:6px}
+.fk-typing i{width:6px;height:6px;border-radius:50%;background:#98A2B3;animation:fkDot 1.1s infinite}
+.fk-typing i:nth-child(2){animation-delay:.16s}
+.fk-typing i:nth-child(3){animation-delay:.32s}
+@keyframes fkDot{0%,60%,100%{opacity:.35;transform:translateY(0)}30%{opacity:1;transform:translateY(-3px)}}
+
+.fk-chips{display:flex;flex-wrap:wrap;gap:6px;padding:4px 12px 10px;flex:0 0 auto}
+.fk-chip{flex:0 0 auto;border:1px solid rgba(20,33,61,.16);background:rgba(255,255,255,.72);color:var(--fk-navy);
+  font-family:'Inter',sans-serif;font-size:12px;font-weight:600;padding:7px 12px;border-radius:999px;cursor:pointer;
+  white-space:nowrap;transition:background .14s ease,border-color .14s ease}
+.fk-chip:hover{background:#fff;border-color:rgba(245,165,36,.9)}
+
+.fk-foot{flex:0 0 auto;border-top:1px solid rgba(16,24,40,.09);padding:10px 12px 8px;background:rgba(255,255,255,.6)}
+.fk-form{display:flex;gap:8px;align-items:center}
+.fk-form input{flex:1;min-width:0;height:42px;border-radius:999px;border:1px solid rgba(16,24,40,.14);background:#fff;
+  padding:0 16px;font-family:'Inter',sans-serif;font-size:13.5px;color:var(--fk-ink);outline:none}
+.fk-form input:focus{border-color:var(--fk-amber);box-shadow:0 0 0 3px rgba(245,165,36,.22)}
+.fk-send{width:42px;height:42px;flex:0 0 auto;border:0;border-radius:50%;background:var(--fk-amber);color:var(--fk-navy);
+  display:flex;align-items:center;justify-content:center;cursor:pointer}
+.fk-send:hover{filter:brightness(1.04)}
+.fk-send svg{width:18px;height:18px}
+.fk-note{font-size:10.5px;color:var(--fk-slate);text-align:center;padding:6px 4px 0;line-height:1.4}
+
+@media(max-width:560px){
+  .fk-chat{right:14px;bottom:14px;left:14px}
+  .fk-fab{position:absolute;right:0;bottom:0;padding:0 16px 0 14px;height:52px;font-size:14px}
+  .fk-panel{position:fixed;right:12px;left:12px;bottom:12px;width:auto;max-width:none;height:calc(100vh - 24px);
+    height:calc(100dvh - 24px);max-height:620px;border-radius:20px}
+  .fk-msg{max-width:90%}
+}
+@media(prefers-reduced-motion:reduce){.fk-chat[data-open="true"] .fk-panel{animation:none}.fk-fab:hover{transform:none}}
