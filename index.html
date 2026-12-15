@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="chat.css">
 <style>
 :root{--navy:#14213D;--navy-2:#1E3057;--amber:#F5A524;--cream:#FAF7F0;--ink:#101828;--slate:#5B6478;--mint:#0E9F6E}
 *{box-sizing:border-box}
@@ -301,5 +302,32 @@ footer a:hover{color:var(--navy)}
     </div>
   </div>
 </footer>
+
+<div class="fk-chat" id="fk-chat" data-open="false">
+  <div class="fk-panel" role="dialog" aria-label="Fakka assistant">
+    <div class="fk-head">
+      <img src="logo-mark.svg" alt="Fakka">
+      <div class="fk-h-txt">
+        <div class="fk-h-t">Fakka assistant</div>
+        <div class="fk-h-s">Student concept &middot; answers from a script</div>
+      </div>
+      <button class="fk-close" type="button" aria-label="Close chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="fk-log" role="log" aria-live="polite" aria-label="Conversation"></div>
+    <div class="fk-chips" aria-label="Suggested questions"></div>
+    <div class="fk-foot">
+      <form class="fk-form" autocomplete="off">
+        <input type="text" name="q" placeholder="Ask about Fakka..." aria-label="Your question">
+        <button class="fk-send" type="submit" aria-label="Send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3L3 10.5l7 2.5 2.5 7L21 3z"/></svg></button>
+      </form>
+      <div class="fk-note">Fakka is a student concept. Nothing here is a live money service.</div>
+    </div>
+  </div>
+  <button class="fk-fab" type="button" aria-label="Ask the Fakka assistant">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.6 9.6 0 0 1-3.3-.6L3 21l1.7-5a8 8 0 0 1-.7-3.4 8.4 8.4 0 0 1 9-8.4 8.4 8.4 0 0 1 8 7.3z"/></svg>
+    <span class="fk-fab-txt">Ask Fakka</span>
+  </button>
+</div>
+<script src="chat.js" defer></script>
 </body>
 </html>
